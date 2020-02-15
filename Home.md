@@ -15,9 +15,9 @@ If you crop a single person, no need to use cylindric
 ## original picture
 [[DSCF1461.jpg]]
 ## crop 1 - original
-[[DSCF1541_2.jpg]]
+[[DSCF1461_2.jpg]]
 ## crop 1 - smartcrop
-[[DSCF1541_perspective2.jpg]]
+[[DSCF1461_perspective2.jpg]]
 
 # Example 4
 ## original picture
