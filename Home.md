@@ -13,6 +13,5 @@ If you crop a single person, no need to use cylindric
 
 # Example 3
 ## original picture
-![](https://www.dropbox.com/s/ouly9mtmxvhpc05/DSCF1542.jpg?dl=0)
-![](https://www.dropbox.com/s/ouly9mtmxvhpc05/DSCF1542.jpg?dl=0)
+![]([[DSCF7143.jpg]])
 test
