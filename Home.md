@@ -32,7 +32,10 @@ If you crop a single person, no need to use cylindric
 [[DSCF1542_perspective1.jpg]]
 
 
-# Example 5
+# Example 6
 ## original picture
 [[DSCF7143.jpg]]
-test
+##  SmartCrop (cylindric projection !)
+
+Thanks to the cylindric projection, the result is significantly better.
+[[DSCF7143_perspective.jpg]]
